@@ -53,13 +53,13 @@
 
 - 六、文件体系：
   - xiaolan：
-    - xldo.py #中心文件
-    - stt.py #语音转文字
-    - tts.py #文字转语音
-    - speaker.py #音响
-    - recorder.py #录音
-    - snowboy.py #snowboy主控
-    - musiclib #音乐库：
+    - xldo.py 
+    - stt.py 
+    - tts.py 
+    - speaker.py 
+    - recorder.py 
+    - snowboy.py 
+    - musiclib：
     
       - ding.wav
       - dong.wav
@@ -67,19 +67,19 @@
       - kacha.mp3
       - speacilrecorde.mp3
       - say.mp3
-    - skills #技能：
+    - skills：
     
-      - xlonly.py #父母私人助理技能
-      - weather.py # 天气查询技能
-      - news.py #新闻播技能
-      - story.py #讲故事技能
-      - joke.py #笑话技能
-      - tuling.py #图灵机器人对话接入技能
-      - clock.py #闹钟技能
-    - snowboy #snowboy唤醒引擎：
+      - xlonly.py 
+      - weather.py 
+      - news.py 
+      - story.py 
+      - joke.py 
+      - tuling.py 
+      - clock.py 
+    - snowboy：
     
-      - snowboydecoder.py #snowboy主要文件
-      - xiaolanxiaolan.pmdl #小蓝小蓝唤醒词
+      - snowboydecoder.py 
+      - xiaolanxiaolan.pmdl 
       - .....(不一一列举）
 
 - 七、:
