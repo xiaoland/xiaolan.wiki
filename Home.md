@@ -6,6 +6,6 @@
 - [原生技能](https://github.com/xiaoland/xiaolan-dev/wiki/技能)
 - [用户贡献技能](https://github.com/xiaoland/xiaolan-dev/wiki/用户贡献技能)
 - [如何自编技能](https://github.com/xiaoland/xiaolan-dev/wiki/如何自己编写技能)
-- [解决方法](https://github.com/xiaoland/xiaolan-dev/wiki/解决方法)
+- [错误解决](https://github.com/xiaoland/xiaolan-dev/wiki/错误解决)
 - [赞助&感谢](https://github.com/xiaoland/xiaolan-dev/wiki/赞助&感谢)
 - [免责声明](https://github.com/xiaoland/xiaolan-dev/wiki/免责声明)
