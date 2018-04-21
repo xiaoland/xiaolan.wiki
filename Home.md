@@ -3,7 +3,7 @@
 - [简介](https://github.com/xiaoland/xiaolan-dev/wiki/简介)
 - [安装&使用](https://github.com/xiaoland/xiaolan-dev/wiki/安装&使用)
 - [特性&技术](https://github.com/xiaoland/xiaolan-dev/wiki/特性&技术)
-- [原生技能](https://github.com/xiaoland/xiaolan-dev/wiki/技能)
+- [原生技能](https://github.com/xiaoland/xiaolan-dev/wiki/原生技能)
 - [用户贡献技能](https://github.com/xiaoland/xiaolan-dev/wiki/用户贡献技能)
 - [如何自编技能](https://github.com/xiaoland/xiaolan-dev/wiki/如何自己编写技能)
 - [错误解决](https://github.com/xiaoland/xiaolan-dev/wiki/错误解决)
