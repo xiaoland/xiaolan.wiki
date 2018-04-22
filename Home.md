@@ -2,7 +2,7 @@
 
 - [简介](https://github.com/xiaoland/xiaolan-dev/wiki/简介)
 - [安装&使用](https://github.com/xiaoland/xiaolan-dev/wiki/安装&使用)
-  - [Respeaker 2Mic Pi Hat安装](https://github.com/xiaoland/xiaolan-dev/wiki/Respeaker 2Mic Pi Hat安装)
+  - [Respeaker 2Mic Pi Hat安装](https://github.com/xiaoland/xiaolan-dev/wiki/Respeaker_2Mic_Pi_Hat安装)
 - [特性&技术](https://github.com/xiaoland/xiaolan-dev/wiki/特性&技术)
 - [原生技能](https://github.com/xiaoland/xiaolan-dev/wiki/原生技能)
 - [用户贡献技能](https://github.com/xiaoland/xiaolan-dev/wiki/用户贡献技能)
