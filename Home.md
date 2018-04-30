@@ -1,4 +1,4 @@
-# ---xiaolan   中文交互式智能家居机器人
+# ----xiaolan小蓝   中文交互式智能家居机器人
 
 - [简介](https://github.com/xiaoland/xiaolan-dev/wiki/简介)
 - [安装&使用](https://github.com/xiaoland/xiaolan-dev/wiki/安装&使用)
